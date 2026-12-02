@@ -1,3 +1,10 @@
+> [!IMPORTANT]
+> **This repository is archived and no longer maintained.** TheoTech continues at
+> **[Cowboy-State-Ai-Solutions/theotech-aquinas](https://github.com/Cowboy-State-Ai-Solutions/theotech-aquinas)**.
+> The new project has working, tested code, a measured evaluation, and documented corrections to earlier claims.
+> The material below is kept unchanged as an early record. It was not tested or reviewed, and some of its
+> claims are superseded by the new project.
+
 # TheoTech Neural Conscience System
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
